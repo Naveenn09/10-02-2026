@@ -10,12 +10,14 @@
 Adafruit_ST7735 tft = Adafruit_ST7735(TFT_CS, TFT_DC, TFT_RST);
 
 void setup() {
-  tft.initR(INITR_BLACKTAB);
+  tft.initR(INITR_GREENTAB);
   tft.setRotation(1);
   tft.fillScreen(ST77XX_BLACK);
 
   // Draw bird logo at center
-  tft.drawRGBBitmap(48, 64, epd_bitmap_img, 32, 32);
+//  tft.drawRGBBitmap(48, 64, epd_bitmap_img, 32, 32);
+  tft.drawRGBBitmap(0, 0, epd_bitmap_img, 128, 160); 
+
 }
 
 void loop() {
